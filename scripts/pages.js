@@ -7,3 +7,4 @@ window.setPage = p => {
 
 const currentPage = new URLSearchParams(location.search).get('page') || 'homepage';
 document.querySelectorAll('[web-page]').forEach(e => e.hidden = e.getAttribute('web-page') != currentPage);
+ 
