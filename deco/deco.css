@@ -4,11 +4,12 @@
   -moz-backdrop-filter: blur(10px);
   -ms-backdrop-filter: blur(10px);
   backdrop-filter: blur(10px);
-  color: rgb(255, 255, 255);
+
 }
 
 #sidebar > * {
   filter: url(#bloom);
+    color: rgb(255, 255, 255);
 }
 #sidebar button {
   background: transparent;
