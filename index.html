@@ -21,18 +21,23 @@
   </style>
 </head>
 <body>
-  <svg width="0" height="0" style="position:absolute">
-  <filter id="bloom" x="-50%" y="-50%" width="200%" height="200%">
-    <feGaussianBlur in="SourceGraphic" stdDeviation="5" result="blur"/>
+ <svg width="0" height="0" style="position:absolute">
+  <filter id="bloom" x="-100%" y="-100%" width="300%" height="300%">
+    <feGaussianBlur in="SourceGraphic" stdDeviation="4" result="blur1"/>
+    <feGaussianBlur in="SourceGraphic" stdDeviation="20" result="blur2"/>
     <feMerge>
-      <feMergeNode in="blur"/>
+      <feMergeNode in="blur2"/>
+      <feMergeNode in="blur2"/>
+      <feMergeNode in="blur1"/>
+      <feMergeNode in="blur1"/>
       <feMergeNode in="SourceGraphic"/>
     </feMerge>
   </filter>
 </svg>
 
+
   <div id="sidebar">
-    <button onclick="window.setPage('homepage')"><img src="icons/ui/pages/homepage.svg" alt="" width="300"><p> Homepage</p></button>
+    <button onclick="window.setPage('homepage')"><img src="icons/ui/pages/homepage.svg" alt="" width="30"><p> Homepage</p></button>
   </div>
   <div id="contents">
     <h1 web-page='homepage'>Hello! Im matwindow, an polish coder!</h1>
