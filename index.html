@@ -4,16 +4,29 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Matwindow's Website</title>
+  <style>
+    body {
+      display: flex;
+      margin: 0;
+    }
+    #sidebar {
+      width: 200px;
+      min-height: 100vh;
+    }
+    #contents {
+      flex: 1;
+    }
+  </style>
 </head>
 <body>
-  <div id="contents">
-  <h1 web-page='homepage'>Hello! Im matwindow, an polish coder!</h1>
-  </div>
-    <button onclick='window.setPage('homepage')'><img src="icons/ui/pages/homepage.png" alt="" width="300"><p> Homepage</p>
-</button>
   <div id="sidebar">
-    <div id="scripts">
-      <script src='scripts/pages.js'></script>
-    </div>
+    <button onclick="window.setPage('homepage')"><img src="icons/ui/pages/homepage.png" alt="" width="300"><p> Homepage</p></button>
+  </div>
+  <div id="contents">
+    <h1 web-page='homepage'>Hello! Im matwindow, an polish coder!</h1>
+  </div>
+  <div id="scripts">
+    <script src='scripts/pages.js'></script>
+  </div>
 </body>
 </html>
