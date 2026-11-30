@@ -13,5 +13,6 @@
 #sidebar button {
   background: transparent;
   border: none;
-  cursor: url("/OS2/themes/normal/cursors/link.svg");
+ cursor: url("/OS2/themes/normal/cursors/link.svg"), alias;
+
 }
